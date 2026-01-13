@@ -7,17 +7,25 @@ A aplicação foi pensada para ser simples e funcional, servindo tanto como exer
 -Funcionalidades
 
 Operações matemáticas básicas:
+
 -Adição
+
 -Subtração
+
 -Multiplicação
+
 -Divisão
 
 Entrada de dados via usuário
+
 Exibição clara dos resultados
+
 Tratamento básico de erros (como divisões por zero, quando aplicável)
 
 -Tecnologias Utilizadas
+
 -Linguagem: C#
+
 -Plataforma: .NET
 
 Ambiente de desenvolvimento: Visual Studio.
